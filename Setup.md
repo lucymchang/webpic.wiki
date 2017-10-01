@@ -1,20 +1,20 @@
-# Instructions for setting up a *webmorph*-based project
+# Instructions for setting up a *webpic*-based project
 
-Below are step-by-step instructions for setting up a custom *webmorph* project.  If you have any questions, please email changlm at si dot edu.
+Below are step-by-step instructions for setting up a custom *webpic* project.  If you have any questions, please email changlm at si dot edu.
 
-## Download *webmorph* files
+## Download *webpic* files
 
-Download compressed *webmorph* files [here](https://www.ocf.berkeley.edu/~luchang/webmorph/generator/webapplet0.9-20161017.zip) (version 0.9, 1 MB, 10/17/2016). Or clone the files with the latest updates from the [*webmorph* folder](https://github.com/lucymchang/webmorph/tree/master/webmorph) in this repository.
+Download compressed *webpic* files [here](https://www.ocf.berkeley.edu/~luchang/webmorph/generator/webapplet0.9-20161017.zip) (version 0.9, 1 MB, 10/17/2016). Or clone the files with the latest updates from the [*webpic* folder](https://github.com/lucymchang/webpic/tree/master/webpic) in this repository.
 
 ## Step 1. Create a Google Form
 
-*webmorph* is functionally a wrapper for a Google Form, providing an interface with additional features to aid in submitting and storing data.  For a general overview on how to use Google Forms, click [here](https://gsuite.google.com/learning-center/products/forms/get-started/).
+*webpic* is functionally a wrapper for a Google Form, providing an interface with additional features to aid in submitting and storing data.  For a general overview on how to use Google Forms, click [here](https://gsuite.google.com/learning-center/products/forms/get-started/).
 
 Create a new [Google Form](https://www.google.com/forms/).  Populate this form with **short answer** format questions, where each question represents one column (or one field) in your resulting data table.
 
-<img src="https://github.com/lucymchang/webmorph/blob/master/wiki/img/forms.png" width="80%">
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/forms.png" width="80%">
 
-## *webmorph* supports the collection of a variety of data types
+## *webpic* supports the collection of a variety of data types
 
 ### Line
 
@@ -29,11 +29,11 @@ you will be able to choose whether this collects the *position* of the point on 
 
 collects the number of points placed
 
-In addition to the user-generated data, there must be two entries required by *webmorph* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
+In addition to the user-generated data, there must be two entries required by *webpic* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
 
-## Step 2. Customize steps using the *webmorph* Generator
+## Step 2. Customize steps using the *webpic* Generator
 
-Navigate to the [*webmorph* Generator](https://www.ocf.berkeley.edu/~luchang/webmorph/generator).  This page automatically detects the Google Form input fields and provides an interface to designate data types to collect, viewing order, and more.
+Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webmorph/generator).  This page automatically detects the Google Form input fields and provides an interface to designate data types to collect, viewing order, and more.
 
 (Image of clicking view form.)
 
