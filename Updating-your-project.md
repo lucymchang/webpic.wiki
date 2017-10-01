@@ -1,4 +1,4 @@
-After first initialization, a file called "remaining.txt" is created in the main webmorph directory. This file keeps track of what files in the images directory have yet to be processed.
+After first initialization, a file called "remaining.txt" is created in the main *webpic* directory. This file keeps track of what files in the images directory have yet to be processed.
 
 # Updating the workflow
 
