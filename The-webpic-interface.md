@@ -1,6 +1,8 @@
 **For a working example, please visit: https://www.ocf.berkeley.edu/~luchang/webpic**
 
-<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/applet.png" width="60%">
+---
+
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/applet.png" width="70%">
 
 *webpic* displays an image on the right-hand side (1) and instructions on the left-hand side (2).
 
