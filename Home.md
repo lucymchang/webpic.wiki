@@ -1,7 +1,9 @@
-## Example application
-Example of use can currently be found at:
+Please refer to the following for examples of features and during setup.
 
-https://www.ocf.berkeley.edu/~luchang/webpic
+A working example can be found here: [Example](https://www.ocf.berkeley.edu/~luchang/webpic).
+
+View the form that generated the example page: [Google Form](https://docs.google.com/a/berkeley.edu/forms/d/1gIQgFDxJWClwS8n9Yjv_fG5S5OrcoNkDJU0fkeDgEv8/viewform).  
+View the real-time results of the example page: [Google Sheet](https://docs.google.com/spreadsheets/d/1ag88baUw2dVWqyNwnoD0wjA1gOGlFA1Dbeg4Av3mjCE/edit?usp=sharing).
 
 
 ## Application generator
