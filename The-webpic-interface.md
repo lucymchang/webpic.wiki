@@ -2,7 +2,7 @@
 
 *webpic* displays an image on the right-hand side (1) and instructions on the left-hand side (2).
 
-An optional image can be displayed with each step (3).
+An optional image can be displayed with each step (3) to provide clarification, diagrams, or examples.
 
 Buttons allow navigation between steps (4).  
 
