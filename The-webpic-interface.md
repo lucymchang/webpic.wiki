@@ -7,3 +7,5 @@ An optional image can be displayed with each step (3) to provide clarification, 
 Buttons allow navigation between steps (4).  
 
 Upon clicking submit, measurements should appear in the associated Google Sheets and the image automatically advances.
+
+**For a working example, please visit: https://www.ocf.berkeley.edu/~luchang/webpic**
