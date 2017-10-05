@@ -30,8 +30,7 @@ Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webmo
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/preview.png" width="80%">
 
-
-<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/preview.png" width="80%">
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/rightclick.png" width="80%">
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/source.png" width="80%">
 
