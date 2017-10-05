@@ -2,6 +2,9 @@
 
 Below are step-by-step instructions for setting up a custom *webpic* project.  If you have any questions, please email changlm at si dot edu.
 
+## Requirements
+
+
 ## Download *webpic* files
 
 Download compressed *webpic* files [here](https://github.com/lucymchang/webpic/blob/master/generator/webpic1.0-20171003.zip) (version 1.0, 225 KB, 10/03/2017). Or clone the files with the latest updates from the [*webpic* folder](https://github.com/lucymchang/webpic/tree/master/webpic) in this repository.
