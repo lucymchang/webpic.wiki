@@ -47,6 +47,8 @@ Place all images you would like processed in the images/ folder.
 
 Upload the entire directory to a web accessible server that supports PHP (if you are unsure, please contact your IT specialist).
 
+As the files required to run *webpic* are small, storage requirements on the hosting server are generally dependent on the file size of the images to be analyzed.
+
 # Instructions on including diagrams
 
 If any step requires a diagram, name the file diagram{STEPNUMBER}.png and place in the root directory. This may be done at any point. If you are unsure of the step number, complete this item later. Diagrams will populate under the text instructions (see example site).
