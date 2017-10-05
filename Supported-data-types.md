@@ -15,10 +15,10 @@ collects the number of points placed
 
 In addition to the user-generated data, there must be two entries required by *webpic* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
 
-* Distance of a line
-* Distance between a point and another point or line endpoint
-* Position of a point
-* Count
+* [Distance of a line](https://github.com/lucymchang/webpic/wiki/Supported-data-types#distance-of-a-line)
+* [Distance between a point and another point or line endpoint](https://github.com/lucymchang/webpic/wiki/Supported-data-types#distance-between-a-point-and-another-point-or-line-endpoint)
+* [Position of a point](https://github.com/lucymchang/webpic/wiki/Supported-data-types#position-of-a-point)
+* [Count](https://github.com/lucymchang/webpic/wiki/Supported-data-types#count)
 
 # Distance of a line
 
