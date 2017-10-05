@@ -10,4 +10,6 @@ An optional image can be displayed with each step (3) to provide clarification, 
 
 Buttons allow navigation between steps (4).  
 
+Additional features include the ability to skip a step (5), which would be recorded as "undefined", and the ability to zoom in to a region of the image by holding down a number key corresponding to magnification power (e.g., the 4 key magnifies the image 4x) (6).
+
 Upon clicking submit, measurements should appear in the associated Google Sheets and the image automatically advances.
