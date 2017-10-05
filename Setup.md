@@ -1,5 +1,3 @@
-# Instructions for setting up a *webpic*-based project
-
 Below are step-by-step instructions for setting up a custom *webpic* project.  If you have any questions, please email changlm at si dot edu.
 
 ## Requirements
