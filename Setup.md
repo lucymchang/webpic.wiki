@@ -26,7 +26,11 @@ In addition to the user-generated data, two additional entries must be created, 
 
 Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webmorph/generator).  This page automatically detects the Google Form input fields and provides an interface to designate data types to collect, viewing order, and more.
 
-(Image of clicking view form.)
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/preview.png" width="80%">
+
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/rightclick.png" width="80%">
+
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/source.png" width="80%">
 
 https://www.computerhope.com/issues/ch000746.htm
 Chrome: Right-click and select "View Page Source"
