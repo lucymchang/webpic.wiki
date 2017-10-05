@@ -4,6 +4,9 @@ Below are step-by-step instructions for setting up a custom *webpic* project.  I
 
 ## Requirements
 
+Initiation of a *webpic* project requires:
+* web hosting through a server that supports PHP
+* a Google Drive account
 
 ## Download *webpic* files
 
