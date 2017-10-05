@@ -14,6 +14,8 @@ Create a new [Google Form](https://www.google.com/forms/).  Populate this form w
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/forms.png" width="80%">
 
+In addition to the user-generated data, there must be two entries required by *webpic* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
+
 ## Step 2. Customize steps using the *webpic* Generator
 
 Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webmorph/generator).  This page automatically detects the Google Form input fields and provides an interface to designate data types to collect, viewing order, and more.
