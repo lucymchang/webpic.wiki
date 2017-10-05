@@ -28,15 +28,9 @@ Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webmo
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/preview.png" width="80%">
 
-<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/rightclick.png" width="80%">
-
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/source.png" width="80%">
 
-https://www.computerhope.com/issues/ch000746.htm
-Chrome: Right-click and select "View Page Source"
-Firefox
-Internet Explorer
-Safari
+For instructions on how to view the page source for various browsers, click [here](https://www.computerhope.com/issues/ch000746.htm).
 
 Submit the source code of the form to
 
