@@ -1,10 +1,6 @@
 This wiki provides detailed documentation for the *webpic* web application.
 
-It includes a description of the interface and instructions for setup.
-
-Initiation of a *webpic* project requires:
-* web hosting through a server that supports PHP
-* a Google Drive account
+It includes a description of the [interface](https://github.com/lucymchang/webpic/wiki/Interface) and step-by-step instructions for [setup](https://github.com/lucymchang/webpic/wiki/Setup).
 
 **A working example can be found here: [Example](https://www.ocf.berkeley.edu/~luchang/webpic).**
 
