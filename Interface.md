@@ -1,4 +1,4 @@
-**For a working example, please visit: https://www.ocf.berkeley.edu/~luchang/webpic**
+**For a working example, please visit: https://www.ocf.berkeley.edu/~luchang/webpic/example**
 
 ---
 
