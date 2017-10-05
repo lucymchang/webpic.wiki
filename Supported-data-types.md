@@ -1,3 +1,20 @@
+## *webpic* supports the collection of a variety of data types
+
+### Line
+
+collects the *distance* of the line drawn
+(image of each)
+
+### Point
+
+you will be able to choose whether this collects the *position* of the point on the image (x,y) or a *distance* relative to a reference point (either the endpoint of a line or another point).  The placement of this point can be constrained to a line.
+
+### Count
+
+collects the number of points placed
+
+In addition to the user-generated data, there must be two entries required by *webpic* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
+
 * Distance of a line
 * Distance between a point and another point or line endpoint
 * Position of a point
