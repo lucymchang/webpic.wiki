@@ -20,7 +20,7 @@ Create a new [Google Form](https://www.google.com/forms/).  Populate this form w
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/forms.png" width="80%">
 
-In addition to the user-generated data, there must be two entries required by *webpic* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
+In addition to the user-generated data, two additional entries must be created, which will be used by *webpic* to record metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
 
 ## Step 2. Customize steps using the *webpic* Generator
 
