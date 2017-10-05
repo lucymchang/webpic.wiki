@@ -27,6 +27,4 @@ you will be able to choose whether this collects the *position* of the point on 
 
 collects the number of points placed
 
-In addition to the user-generated data, there must be two entries required by *webpic* to collect metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
-
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step5.png" width = "70%">
