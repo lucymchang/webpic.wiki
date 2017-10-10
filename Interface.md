@@ -1,4 +1,8 @@
-**For a working example, please visit: https://www.ocf.berkeley.edu/~luchang/webpic/example**
+*webpic* serves as a wrapper for Google Forms, allowing users to interact with an image in a browser and send data as a Form submission into an associated Google Sheet.
+
+**For a working example, visit: https://www.ocf.berkeley.edu/~luchang/webpic/example**
+
+To view collected data from the example in real time, visit: https://docs.google.com/spreadsheets/d/1ag88baUw2dVWqyNwnoD0wjA1gOGlFA1Dbeg4Av3mjCE/edit?usp=sharing
 
 ---
 
