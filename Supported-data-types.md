@@ -9,22 +9,22 @@
 collects the *distance* of the line drawn
 (image of each)
 
-<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step1.gif" width = "70%">
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step1.gif">
 
 ## Distance between a point and another point or line endpoint
 
 you will be able to choose whether this collects the *position* of the point on the image (x,y) or a *distance* relative to a reference point (either the endpoint of a line or another point).  The placement of this point can be constrained to a line.
 
-<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step2.gif" width = "70%">
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step2.gif">
 
 ## Position of a point
 
-<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step3.gif" width = "70%">
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step3.gif">
 
-<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step4.gif" width = "70%">
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step4.gif">
 
 ## Count
 
 collects the number of points placed
 
-<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step5.gif" width = "70%">
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step5.gif">
