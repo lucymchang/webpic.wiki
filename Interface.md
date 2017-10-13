@@ -16,6 +16,8 @@ Each intended measurement (length, position, or count) is considered to be one s
 
 Instructions for completing each step are displayed on the left-hand side (2) and may be accompanied by an optional image to provide clarification, diagrams, or examples (3).
 
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/diagram.gif">
+
 The user then draws a line or places points on the image in order to complete the step.  They would then advance to the next step (or revisit a previous one) using the displayed buttons (4) or by pressing the Enter key.
 
 Upon completion of the final step and clicking submit, measurements appear as a new entry in a Google Sheet (see [Setup](https://github.com/lucymchang/webpic/wiki/Setup)) and the image automatically advances to the next image in the folder.  Future 
@@ -24,4 +26,8 @@ Additional features include the ability to skip a step (5), which would as "unde
 
 ---
 
-# Accessing results
+# Accessing data
+
+Google Forms stores form submissions in 
+
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/results.gif">
