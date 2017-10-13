@@ -19,7 +19,7 @@ Collect the *distance* between a point placed on the image and another point or 
 
 ## Position of a point
 
-Collect the *position* of the point on the image (x,y).  The placement of this point can be constrained to a line.
+Collect the *position* of the point on the image (x,y).  The placement of this point can be constrained to a line or may be free-floating.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step3.gif">
 
