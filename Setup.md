@@ -1,13 +1,15 @@
 Below are step-by-step instructions for setting up a custom *webpic* project.  If you have any questions, please email changlm at si dot edu.
 
-* Requirements
+* [Requirements](https://github.com/lucymchang/webpic/wiki/Setup#requirements)
 * Setup
-    * Step 1. Create a Google Form
-    * Step 2. Copy the page source
-    * Step 3. Customize steps using the *webpic* Generator
-    * Step 4. Upload the site
-* Adding diagrams
-* Accessing results
+    * [Step 1. Create a Google Form](https://github.com/lucymchang/webpic/wiki/Setup#step-1-create-a-google-form)
+    * [Step 2. Copy the page source](https://github.com/lucymchang/webpic/wiki/Setup#step-2-copy-the-page-source)
+    * [Step 3. Customize steps using the *webpic* Generator](https://github.com/lucymchang/webpic/wiki/Setup#step-3-customize-steps-using-the-webpic-generator)
+    * [Step 4. Upload the site](https://github.com/lucymchang/webpic/wiki/Setup#step-4-prepare-and-upload-the-site)
+* [Adding diagrams](https://github.com/lucymchang/webpic/wiki/Setup#instructions-on-including-diagrams)
+* [Accessing results](https://github.com/lucymchang/webpic/wiki/Setup#accessing-results)
+
+---
 
 ## Requirements
 
@@ -63,11 +65,13 @@ Download compressed *webpic* files by clicking the download button [here](https:
 Next:
 1. Replace map.json in the webpic directory with the map.json file you created in Step 3.
 2. Place all images you would like processed in the images/ folder.
-3. Upload the entire directory to a web accessible server that supports [PHP](http://php.net/) (if you are unsure, please contact your IT specialist).  You can now access and use the site from anywhere with internet connection.
+3. Upload the entire directory to a web accessible server that supports [PHP](http://php.net/) (if you are unsure, please contact your IT specialist).
+
+You can now access and use the site from anywhere with internet connection.
 
 # Instructions on including diagrams
 
-If you would like to include a diagram for any step, name the file diagram{STEPNUMBER}.png and place in the main webpic directory. This may be done at any point. If you are unsure of the step number, complete this item later. Diagrams will populate under the text instructions (see example site).
+If you would like to include a diagram for any step, name the file diagram{STEPNUMBER}.png and place in the main webpic directory. This may be done at any point. If you are unsure of the step number, complete this item later. Diagrams will populate under the text instructions (see [example site](https://www.ocf.berkeley.edu/~luchang/webpic/example)).
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/diagram.gif">
 
