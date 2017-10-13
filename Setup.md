@@ -53,6 +53,8 @@ Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webpi
 
 Submit the source code of the form to the input field on the Generator page and click "Submit Source".
 
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/generator.png" width="80%">
+
 Boxes will appear corresponding to each Form field you created.  This is where you can provide for each step: a title for each step, instructions, and a [data type](https://github.com/lucymchang/webpic/wiki/Supported-data-types) designation so that the web applet can interpret and provide for the user the appropriate tool for data collection.
 
 Drag and drop each box into the order you would like the workflow to proceed.  You may drag points onto lines to constrain the placement of the point to that line.
