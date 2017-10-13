@@ -1,5 +1,15 @@
 Below are step-by-step instructions for setting up a custom *webpic* project.  If you have any questions, please email changlm at si dot edu.
 
+* Requirements
+* Download *webpic* files
+* Setup
+** Step 1.
+** Step 2.
+** Step 3.
+** Step 4.
+* Adding diagrams
+* Accessing results
+
 ## Requirements
 
 Initiation of a *webpic* project requires:
@@ -65,3 +75,9 @@ As the files required to run *webpic* are small, storage requirements on the hos
 # Instructions on including diagrams
 
 If any step requires a diagram, name the file diagram{STEPNUMBER}.png and place in the root directory. This may be done at any point. If you are unsure of the step number, complete this item later. Diagrams will populate under the text instructions (see example site).
+
+# Accessing results
+
+Google Forms stores form submissions in a Google Sheet.  You can access this Sheet by revisiting the original form, clicking the tab for Responses, and clicking the green Sheet icon.
+
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/results.gif">
