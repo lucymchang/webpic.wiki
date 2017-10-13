@@ -23,11 +23,3 @@ The user then draws a line or places points on the image in order to complete th
 Upon completion of the final step and clicking submit, measurements appear as a new entry in a Google Sheet (see [Setup](https://github.com/lucymchang/webpic/wiki/Setup)) and the image automatically advances to the next image in the folder.  Future 
 
 Additional features include the ability to skip a step (5), which would as "undefined" in the Google Sheet results, and the ability to zoom in to a region of the image by holding down a number key corresponding to magnification power (e.g., the 4 key magnifies the image 4x) (6).
-
----
-
-# Accessing data
-
-Google Forms stores form submissions in 
-
-<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/results.gif">
