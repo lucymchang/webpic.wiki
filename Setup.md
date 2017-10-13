@@ -26,7 +26,7 @@ In addition to the user-generated data, two additional entries must be created, 
 
 Once you are satisfied that the form contains all the fields matching 
 
-Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webmorph/generator).  This page automatically detects the Google Form input fields and provides an interface to designate data types to collect, viewing order, and more.
+Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webpic/generator).  This page automatically detects the Google Form input fields and provides an interface to designate data types to collect, viewing order, and more.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/preview.png" width="80%">
 
