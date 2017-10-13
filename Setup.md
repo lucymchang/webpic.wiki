@@ -1,12 +1,11 @@
 Below are step-by-step instructions for setting up a custom *webpic* project.  If you have any questions, please email changlm at si dot edu.
 
 * Requirements
-* Download *webpic* files
 * Setup
-    * Step 1.
-    * Step 2.
-    * Step 3.
-    * Step 4.
+    * Step 1. Create a Google Form
+    * Step 2. Copy the page source
+    * Step 3. Customize steps using the *webpic* Generator
+    * Step 4. Upload the site
 * Adding diagrams
 * Accessing results
 
@@ -17,10 +16,6 @@ Initiation of a *webpic* project requires:
 * a Google Drive account
 
 Users must have internet access to submit data.
-
-## Download *webpic* files
-
-Download compressed *webpic* files by clicking the download button [here](https://github.com/lucymchang/webpic/blob/master/webpic1.0-20171010.zip) (version 1.0, 943 KB, 10/10/2017). Or clone the files with the latest updates from the [*webpic* folder](https://github.com/lucymchang/webpic/tree/master/webpic) in this repository.
 
 ## Step 1. Create a Google Form
 
@@ -59,20 +54,22 @@ Boxes will appear corresponding to each Form field you created.  This is where y
 
 Drag and drop each box into the order you would like the workflow to proceed.  You may drag points onto lines to constrain the placement of the point to that line.
 
-## Step 4. Copy generator output and update files
+Once configuration is complete, copy and save the output text at the bottom of the page into a plain text file called "map.json" (make sure .json is the file extension and not .rtf, .txt, or anything else).
 
-1. Replace map.json in the root directory with your own.
+## Step 4. Prepare and upload the site
+
+Download compressed *webpic* files by clicking the download button [here](https://github.com/lucymchang/webpic/blob/master/webpic1.0-20171010.zip) (version 1.0, 943 KB, 10/10/2017). Or clone the files with the latest updates from the [*webpic* folder](https://github.com/lucymchang/webpic/tree/master/webpic) in this repository.
+
+Next:
+1. Replace map.json in the webpic directory with the map.json file you created in Step 3.
 2. Place all images you would like processed in the images/ folder.
-
-## Step 4. Host online
-
-Upload the entire directory to a web accessible server that supports [PHP](http://php.net/) (if you are unsure, please contact your IT specialist).
-
-As the files required to run *webpic* are small, storage requirements on the hosting server are generally dependent on the file size of the images to be analyzed.
+3. Upload the entire directory to a web accessible server that supports [PHP](http://php.net/) (if you are unsure, please contact your IT specialist).  You can now access and use the site from anywhere with internet connection.
 
 # Instructions on including diagrams
 
-If any step requires a diagram, name the file diagram{STEPNUMBER}.png and place in the root directory. This may be done at any point. If you are unsure of the step number, complete this item later. Diagrams will populate under the text instructions (see example site).
+If you would like to include a diagram for any step, name the file diagram{STEPNUMBER}.png and place in the main webpic directory. This may be done at any point. If you are unsure of the step number, complete this item later. Diagrams will populate under the text instructions (see example site).
+
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/diagram.gif">
 
 # Accessing results
 
