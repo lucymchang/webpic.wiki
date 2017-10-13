@@ -8,12 +8,14 @@ This will pick up from where you left off in the image list.  If you wish to sta
 
 # Updating instructions
 
-You can update the instructions in the map.json file.
+You can update the instructions by opening the map.json file in a text editor and making the appropriate changes.
 
-Please be aware that special symbols and smart quotes will generally break how the web applet reads the file.  If there are any issues, please contact changlm at si dot edu.
+Please be aware that special symbols and smart quotes will generally break how the web applet reads the file.  If you encounter any issues, please contact changlm at si dot edu.
 
 # Updating the images being processed
 
-Add or delete the image files from your hosted images folder.  There are then two options for updating the queue:
+Add or delete the image files from your hosted images folder.
+
+There are then two options for updating the queue:
 1. Open "remaining.txt" in a text editor (Notepad or TextEdit) and manually add or remove file names. This simply updates the queue to reflect the changes you have made in the images folder.
 2. Delete "remaining.txt". This will re-initialize the project, listing all images in the images folder to be processed and starting the queue of images from alphabetical start.
