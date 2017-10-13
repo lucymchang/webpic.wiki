@@ -51,17 +51,13 @@ Next, view the page source for the Form in preview mode.  Often this can be done
 
 Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webpic/generator).  This page automatically detects the Google Form input fields and provides an interface to designate data types to collect, viewing order, and more.
 
-Submit the source code of the form to
+Submit the source code of the form to the input field on the Generator page and click "Submit Source".
 
-Drag and drop each item below into the order you would like the workflow to proceed.  Points may also be nested hierarchically under lines - this will constrain the placement of the point to that line.
+Boxes will appear corresponding to each Form field you created.  This is where you can provide for each step: a title for each step, instructions, and a [data type](https://github.com/lucymchang/webpic/wiki/Supported-data-types) designation so that the web applet can interpret and provide for the user the appropriate tool for data collection.
 
-Each item contains the following options:
-* **Title** This field populates the name of your step ("Step #. {Title}").
-* **Type of data** (required) This field dictates what data will be collected. See step 1 of these instructions for brief descriptions of available options.
-* **Description or instructions for this step** This text appears below the title of the step and serves as a place to describe the task.
-* **Would you like a distance returned using this?** This option appears for steps of type Line or Point. For lines and points, you may choose to collect a distance along the length of the line or from the point to either another point or from the START or END of a line.
+Drag and drop each box into the order you would like the workflow to proceed.  You may drag points onto lines to constrain the placement of the point to that line.
 
-## Step 3. Copy generator output and update files
+## Step 4. Copy generator output and update files
 
 1. Replace map.json in the root directory with your own.
 2. Place all images you would like processed in the images/ folder.
