@@ -7,13 +7,13 @@
 
 ## Distance of a line
 
-Collect the *distance* of a drawn line.
+Collect the *distance* of a drawn line.  Endpoints are labelled "a" and "b" based on which end was placed first.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step1.gif">
 
 ## Distance between a point and another point or line endpoint
 
-Collect the *distance* between a point placed on the image and another point or an endpoint of a drawn line.  The placement of this point can be constrained to a line.  The example shown below returns the distance between the point and endpoint 1a (which is the first end of the line that was placed).
+Collect the *distance* between a point placed on the image and another point or an endpoint of a drawn line.  The placement of this point can be constrained to a line.  The example shown below returns the distance between the point and endpoint 1a.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step2.gif">
 
