@@ -14,27 +14,32 @@ Download compressed *webpic* files by clicking the download button [here](https:
 
 ## Step 1. Create a Google Form
 
-*webpic* is functionally a wrapper for a Google Form, providing an interface with additional features to aid in submitting and storing data.  For a general overview on how to use Google Forms, click [here](https://gsuite.google.com/learning-center/products/forms/get-started/).
+To begin setup, create a new [Google Form](https://www.google.com/forms/).  *webpic* is functionally a wrapper for a Google Form, providing an interface with additional features to aid in submitting and storing data.  For a general overview on how to use Google Forms, click [here](https://gsuite.google.com/learning-center/products/forms/get-started/).
 
-Create a new [Google Form](https://www.google.com/forms/).  Populate this form with **short answer** format questions, where each question represents one column (or one field) in your resulting data table.
+Populate this form with **short answer** format questions, where each question represents one column (or one field) in your resulting data table.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/forms.png" width="80%">
 
-In addition to the user-generated data, two additional entries must be created, which will be used by *webpic* to record metadata: **image**, which collects the file name being viewed, and **scale**, which records how much the image has been resized to fit in the applet viewing area.
+In addition to the user-generated data, two additional entries must be created, which will be used by *webpic* to record metadata:
+* **image**, which collects the file name being viewed, and
+* **scale**, which records how much the image has been resized to fit in the applet viewing area.
 
-## Step 2. Customize steps using the *webpic* Generator
+The Google Form created for the example can be viewed [here](https://docs.google.com/a/berkeley.edu/forms/d/1gIQgFDxJWClwS8n9Yjv_fG5S5OrcoNkDJU0fkeDgEv8/viewform).
 
-Once you are satisfied that the form contains all the fields matching 
+## Step 2. Copy the page source
 
-Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webpic/generator).  This page automatically detects the Google Form input fields and provides an interface to designate data types to collect, viewing order, and more.
+Once you are satisfied that the form contains all the fields necessary for your research project, preview your form using the button in the upper-right corner of the page.  You should then see the Form without editable fields.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/preview.png" width="80%">
-
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/rightclick.png" width="80%">
+
+Next, view the page source for the Form in preview mode.  Often this can be done by right-clicking the page (shown above for Chrome) or selecting the appropriate option from the View menu.  For instructions on how to view the page source for various browsers, click [here](https://www.computerhope.com/issues/ch000746.htm).  Once the source is viewable, select and copy all the text.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/source.png" width="80%">
 
-For instructions on how to view the page source for various browsers, click [here](https://www.computerhope.com/issues/ch000746.htm).
+## Step 3. Customize steps using the *webpic* Generator
+
+Navigate to the [*webpic* Generator](https://www.ocf.berkeley.edu/~luchang/webpic/generator).  This page automatically detects the Google Form input fields and provides an interface to designate data types to collect, viewing order, and more.
 
 Submit the source code of the form to
 
@@ -48,12 +53,12 @@ Each item contains the following options:
 
 ## Step 3. Copy generator output and update files
 
-Replace map.json in the root directory with your own.
-Place all images you would like processed in the images/ folder.
+1. Replace map.json in the root directory with your own.
+2. Place all images you would like processed in the images/ folder.
 
 ## Step 4. Host online
 
-Upload the entire directory to a web accessible server that supports PHP (if you are unsure, please contact your IT specialist).
+Upload the entire directory to a web accessible server that supports [PHP](http://php.net/) (if you are unsure, please contact your IT specialist).
 
 As the files required to run *webpic* are small, storage requirements on the hosting server are generally dependent on the file size of the images to be analyzed.
 
