@@ -3,10 +3,10 @@ Below are step-by-step instructions for setting up a custom *webpic* project.  I
 * Requirements
 * Download *webpic* files
 * Setup
-** Step 1.
-** Step 2.
-** Step 3.
-** Step 4.
+    * Step 1.
+    * Step 2.
+    * Step 3.
+    * Step 4.
 * Adding diagrams
 * Accessing results
 
