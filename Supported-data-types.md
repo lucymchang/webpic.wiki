@@ -1,4 +1,5 @@
 ## *webpic* supports the collection of a variety of data types
+
 * [Distance of a line](https://github.com/lucymchang/webpic/wiki/Supported-data-types#distance-of-a-line)
 * [Distance between a point and another point or line endpoint](https://github.com/lucymchang/webpic/wiki/Supported-data-types#distance-between-a-point-and-another-point-or-line-endpoint)
 * [Position of a point](https://github.com/lucymchang/webpic/wiki/Supported-data-types#position-of-a-point)
@@ -6,18 +7,19 @@
 
 ## Distance of a line
 
-collects the *distance* of the line drawn
-(image of each)
+Collect the *distance* of a drawn line.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step1.gif">
 
 ## Distance between a point and another point or line endpoint
 
-you will be able to choose whether this collects the *position* of the point on the image (x,y) or a *distance* relative to a reference point (either the endpoint of a line or another point).  The placement of this point can be constrained to a line.
+Collect the *distance* between a point placed on the image and another point or an endpoint of a drawn line.  The placement of this point can be constrained to a line.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step2.gif">
 
 ## Position of a point
+
+Collect the *position* of the point on the image (x,y).  The placement of this point can be constrained to a line.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step3.gif">
 
@@ -25,6 +27,6 @@ you will be able to choose whether this collects the *position* of the point on 
 
 ## Count
 
-collects the number of points placed
+Collects the *number* of points placed on the image.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/step5.gif">
