@@ -7,8 +7,8 @@ Below are step-by-step instructions for setting up a custom *webpic* project.  I
     * [Step 3. Customize steps using the *webpic* Generator](https://github.com/lucymchang/webpic/wiki/Setup#step-3-customize-steps-using-the-webpic-generator)
     * [Step 4. Upload the site](https://github.com/lucymchang/webpic/wiki/Setup#step-4-prepare-and-upload-the-site)
     * [Step 5. Navigate to your new project page](https://github.com/lucymchang/webpic/wiki/Setup#step-5-navigate-to-your-new-project-page)
-* [Adding diagrams](https://github.com/lucymchang/webpic/wiki/Setup#instructions-on-including-diagrams)
 * [Accessing results](https://github.com/lucymchang/webpic/wiki/Setup#accessing-results)
+* [Adding diagrams](https://github.com/lucymchang/webpic/wiki/Setup#instructions-on-including-diagrams)
 
 ---
 
@@ -72,14 +72,14 @@ Next:
 
 You can now access and use the site from anywhere with internet connection.
 
-# Instructions on including diagrams
-
-If you would like to include a diagram for any step, name the file diagram{STEPNUMBER}.png and place in the main webpic directory. This may be done at any point. If you are unsure of the step number, complete this item later. Diagrams will populate under the text instructions (see [example site](https://www.ocf.berkeley.edu/~luchang/webpic/example)).
-
-<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/diagram.gif">
-
 # Accessing results
 
 Google Forms stores form submissions in a Google Sheet.  You can access this Sheet by revisiting the original form, clicking the tab for Responses, and clicking the green Sheet icon.
 
 <img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/results.gif">
+
+# Instructions on including diagrams (optional)
+
+If you would like to include a diagram for any step, name the file diagram{STEPNUMBER}.png and place in the main webpic directory. This may be done at any point. If you are unsure of the step number, complete this item later. Diagrams will populate under the text instructions (see [example site](https://www.ocf.berkeley.edu/~luchang/webpic/example)).
+
+<img src="https://github.com/lucymchang/webpic/blob/master/wiki/img/diagram.gif">
