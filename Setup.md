@@ -6,6 +6,7 @@ Below are step-by-step instructions for setting up a custom *webpic* project.  I
     * [Step 2. Copy the page source](https://github.com/lucymchang/webpic/wiki/Setup#step-2-copy-the-page-source)
     * [Step 3. Customize steps using the *webpic* Generator](https://github.com/lucymchang/webpic/wiki/Setup#step-3-customize-steps-using-the-webpic-generator)
     * [Step 4. Upload the site](https://github.com/lucymchang/webpic/wiki/Setup#step-4-prepare-and-upload-the-site)
+    * [Step 5. Navigate to your new project page](https://github.com/lucymchang/webpic/wiki/Setup#step-5-prepare-and-upload-the-site)
 * [Adding diagrams](https://github.com/lucymchang/webpic/wiki/Setup#instructions-on-including-diagrams)
 * [Accessing results](https://github.com/lucymchang/webpic/wiki/Setup#accessing-results)
 
