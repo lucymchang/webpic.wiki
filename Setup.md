@@ -12,13 +12,15 @@ Below are step-by-step instructions for setting up a custom *webpic* project.  I
 
 ---
 
-## Requirements
+# Requirements
 
 Initiation of a *webpic* project requires:
 * web hosting through a server that supports PHP
 * a Google Drive account
 
 Users must have internet access to submit data.
+
+# Setup
 
 ## Step 1. Create a Google Form
 
