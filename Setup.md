@@ -68,6 +68,8 @@ Next:
 2. Place all images you would like processed in the images/ folder.
 3. Upload the entire directory to a web accessible server that supports [PHP](http://php.net/) (if you are unsure, please contact your IT specialist).
 
+## Step 5. Navigate to your new project page
+
 You can now access and use the site from anywhere with internet connection.
 
 # Instructions on including diagrams
