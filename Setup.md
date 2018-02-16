@@ -61,14 +61,15 @@ Drag and drop each box into the order you would like the workflow to proceed.  Y
 
 Once configuration is complete, copy and save the output text at the bottom of the page into a plain text file called "map.json" (make sure .json is the file extension and not .rtf, .txt, or anything else).
 
-## Step 4. Prepare and upload the site
+## Step 4. Prepare the site
 
-Download compressed *webpic* files by clicking the download button [here](https://github.com/lucymchang/webpic/blob/master/webpic1.0-20171010.zip) (version 1.0, 943 KB, 10/10/2017). Or clone the files with the latest updates from the [*webpic* folder](https://github.com/lucymchang/webpic/tree/master/webpic) in this repository.
+* **Download** compressed *webpic* files by clicking the download button [here](https://github.com/lucymchang/webpic/blob/master/webpic1.0-20171010.zip) (version 1.0, 943 KB, 10/10/2017). Or clone the files with the latest updates from the [*webpic* folder](https://github.com/lucymchang/webpic/tree/master/webpic) in this repository.
 
-Next:
-1. Replace map.json in the webpic directory with the map.json file you created in Step 3.
-2. Place all images you would like processed in the images/ folder.
-3. Upload the entire directory to a web accessible server that supports [PHP](http://php.net/) (if you are unsure, please contact your IT specialist).
+* **Replace** map.json in the webpic directory with the map.json file you created in Step 3.
+
+* **Place** all images you would like processed in the images/ folder.
+
+* **Upload** the entire directory to a web accessible server that supports [PHP](http://php.net/) (if you are unsure about this, please contact your IT specialist).
 
 ## Step 5. Navigate to your new project page
 
