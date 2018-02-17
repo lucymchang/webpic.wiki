@@ -67,13 +67,13 @@ Once configuration is complete, copy and save the output text at the bottom of t
 
 * **Replace** map.json in the webpic directory with the map.json file you created in Step 3.
 
-* **Place** all images you would like processed in the images/ folder.
+* **Place** all images you would like processed in the "images/" folder.
 
-* **Upload** the entire directory to a web accessible server that supports [PHP](http://php.net/) (if you are unsure about this, please contact your IT specialist).
+* **Upload** the entire webpic directory to a web accessible server that supports [PHP](http://php.net/) (if you are unsure about this, please contact your IT specialist).
 
 ## Step 5. Navigate to your new project page
 
-You can now access and use the site from anywhere with internet connection.
+You can now access and use the site from anywhere with internet connection at the location where the webpic directory was uploaded (e.g. https&#58;//hostname.edu/user/webpic).  The first photo from the "images/" folder will automatically load into the viewing screen on the right.  The site is now ready to collect data.
 
 # Accessing results
 
